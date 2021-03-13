@@ -1,0 +1,1 @@
+![](https://github.com/vsudilovskiy/Fireplace/blob/main/FP_wiring.png)
